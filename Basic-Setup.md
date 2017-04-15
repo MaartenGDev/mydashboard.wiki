@@ -35,6 +35,9 @@ All configured sources should return `JSON`.
   }
 ]
 ```
+### Example
+![Card Example](https://raw.githubusercontent.com/MaartenGDev/mydashboard/master/docs/images/collections/card.png)
+
 ## Chart Collection API
 ```js
 {
@@ -58,6 +61,9 @@ All configured sources should return `JSON`.
 }
 
 ```
+### Example
+![Chart example](https://raw.githubusercontent.com/MaartenGDev/mydashboard/master/docs/images/collections/chart.png)
+
 ## Table Collection API
 ```js
 {
@@ -91,3 +97,5 @@ All configured sources should return `JSON`.
   ]
 }
 ```
+### Example
+![Table example](https://raw.githubusercontent.com/MaartenGDev/mydashboard/master/docs/images/collections/table.png)
