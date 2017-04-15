@@ -19,27 +19,27 @@ All configured sources should return `JSON`.
 ```json
 [
   {
-    "image": "https://source.unsplash.com/random",
-    "title": "My first card",
-    "description": "This is my first card"
+    image: "https://source.unsplash.com/random",
+    title: "My first card",
+    description: "This is my first card"
   },
   {
-    "image": "https://source.unsplash.com/random",
-    "title": "My second card",
-    "description": "Another hello world here?"
+    image: "https://source.unsplash.com/random",
+    title: "My second card",
+    description: "Another hello world here?"
   },
   {
-    "image": "https://source.unsplash.com/random",
-    "title": "My second card",
-    "description": "Last card"
+    image: "https://source.unsplash.com/random",
+    title: "My second card",
+    description: "Last card"
   }
 ]
 ```
 ## Chart Collection API
 ```json
 {
-  "title": "Programming Languages",
-  "labels": [
+  title: "Programming Languages",
+  labels: [
     "JavaScript",
     "SQL",
     "Java",
@@ -47,7 +47,7 @@ All configured sources should return `JSON`.
     "Python",
     "PHP"
   ],
-  "data": [
+  data: [
     62,
     51,
     39,
@@ -61,18 +61,18 @@ All configured sources should return `JSON`.
 ## Table Collection API
 ```json
 {
-  "columns": [
+  columns: [
     {
-      "name": "Title"
+      name: "Title"
     },
     {
-      "name": "Description"
+      name: "Description"
     },
     {
-      "name": "Count"
+      name: "Count"
     },
   ],
-  "rows": [
+  rows: [
     [
       "First Row - Title Column",
       "First Row - Description Column",
