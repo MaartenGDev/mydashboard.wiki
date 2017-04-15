@@ -16,7 +16,7 @@ All configured sources should return `JSON`.
 
 # Collection Api Examples
 ## Card collection API
-```json
+```js
 [
   {
     image: "https://source.unsplash.com/random",
@@ -36,7 +36,7 @@ All configured sources should return `JSON`.
 ]
 ```
 ## Chart Collection API
-```json
+```js
 {
   title: "Programming Languages",
   labels: [
@@ -59,7 +59,7 @@ All configured sources should return `JSON`.
 
 ```
 ## Table Collection API
-```json
+```js
 {
   columns: [
     {
