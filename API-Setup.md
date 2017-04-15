@@ -13,7 +13,7 @@ npm/yarn db:migrate
 The REST API is now ready to update/create/delete collections.
 
 ## Seed API setup
-The project comes with a default `seed` endpoint. This endpoint provides an easy way to test the Collection API with some test data.
+The project comes with a default `seed` endpoint. This endpoint provides an easy way to test your dashboard with some test data.
 
 ### Endpoints
 #### Card seed data
