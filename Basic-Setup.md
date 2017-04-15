@@ -38,7 +38,7 @@ All configured sources should return `JSON`.
 ### Example
 ![Card Example](https://raw.githubusercontent.com/MaartenGDev/mydashboard/master/docs/images/collections/card.png)
 
-## Chart Collection API
+## Chart collection API
 ```js
 {
   title: "Programming Languages",
@@ -64,7 +64,7 @@ All configured sources should return `JSON`.
 ### Example
 ![Chart example](https://raw.githubusercontent.com/MaartenGDev/mydashboard/master/docs/images/collections/chart.png)
 
-## Table Collection API
+## Table collection API
 ```js
 {
   columns: [
